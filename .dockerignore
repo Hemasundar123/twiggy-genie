@@ -1,0 +1,10 @@
+.env*
+.git
+*.sqlite*
+node_modules
+.sites-runtime
+.wrangler
+dist
+.next
+outputs
+work

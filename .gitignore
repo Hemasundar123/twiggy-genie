@@ -1,0 +1,16 @@
+.env
+*.sqlite*
+node_modules/
+__pycache__/
+.venv/
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+*.p12
+*.db
+*.db-*
+.DS_Store
+dist/
+.wrangler/

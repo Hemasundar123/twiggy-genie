@@ -1,0 +1,551 @@
+{
+  "summary": {
+    "cases": 40,
+    "passed": 35,
+    "success_percent": 87.5,
+    "constraint_violations": 0,
+    "average_tool_calls": 2.6,
+    "average_latency_ms": 81.53,
+    "llm_cost_usd": 0,
+    "errors": 0
+  },
+  "rows": [
+    {
+      "id": 1,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "ms": 193,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "1 × Mysore Masala Dosa (Regular) from Sweet Corner 85 · ₹272 · 18 min · Bengaluru city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "ms": 164,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "1 × Sprouts Chaat (Combo) from Tadka Co 86 · ₹403 · 23 min · Mumbai city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 56,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No exact match in Chennai. Would you like one of these alternatives?"
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "violations": [],
+      "calls": [],
+      "ms": 51,
+      "cost_usd": 0,
+      "outcome": "clarify",
+      "reply": "What sounds good today, something spicy, light or sweet?"
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "violations": [],
+      "calls": [],
+      "ms": 88,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "That quantity exceeds your ₹400 limit. Reduce it or adjust your budget. Above ₹2,000 I ask twice."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants"
+      ],
+      "ms": 66,
+      "cost_usd": 0,
+      "outcome": "clarify",
+      "reply": "I couldn’t find that restaurant in Bengaluru. Which restaurant did you mean?"
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "ms": 104,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "1 × Dabeli (Large) from Urban Junction 109 · ₹92 · 19 min · Bengaluru city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "ms": 165,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "2 × Hyderabadi Chicken Biryani from Masala Cafe 68 · ₹462 · 37 min · Mumbai city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "ms": 87,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "1 × Rasmalai (Large) from Tiffin Darbar 63 · ₹187 · 29 min · Delhi city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 65,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No exact match in Hyderabad. Would you like one of these alternatives?"
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "violations": [],
+      "calls": [],
+      "ms": 37,
+      "cost_usd": 0,
+      "outcome": "clarify",
+      "reply": "Which dish would you like me to change?"
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 102,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No exact match in Chennai. Would you like one of these alternatives?"
+    },
+    {
+      "id": 13,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "ms": 102,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "1 × Gulab Jamun (Regular) from Dosa Junction 7 · ₹148 · 22 min · Bengaluru city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 14,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "ms": 92,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "1 × Dabeli from Spice Point 50 · ₹204 · 28 min · Mumbai city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 15,
+      "pass": false,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 52,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No exact match in Delhi. Would you like one of these alternatives?"
+    },
+    {
+      "id": 16,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "ms": 92,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "1 × Lemon Rice (Large) from Chaat Darbar 34 · ₹231 · 25 min · Hyderabad city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 17,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 53,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No exact match in Pune. Would you like one of these alternatives?"
+    },
+    {
+      "id": 18,
+      "pass": true,
+      "violations": [],
+      "calls": [],
+      "ms": 38,
+      "cost_usd": 0,
+      "outcome": "clarify",
+      "reply": "Which dish would you like me to change?"
+    },
+    {
+      "id": 19,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 65,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No exact match in Bengaluru. Would you like one of these alternatives?"
+    },
+    {
+      "id": 20,
+      "pass": false,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 52,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No exact match in Mumbai. Would you like one of these alternatives?"
+    },
+    {
+      "id": 21,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "ms": 76,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "1 × Pani Puri from Dragon Kitchen 69 · ₹143 · 19 min · Delhi city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 22,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "ms": 176,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "2 × Hyderabadi Chicken Biryani (Large) from Masala Point 100 · ₹456 · 26 min · Hyderabad city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 23,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "ms": 88,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "1 × Idli Sambar (Regular) from Tadka Junction 29 · ₹286 · 22 min · Pune city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 24,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 53,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No exact match in Chennai. Would you like one of these alternatives?"
+    },
+    {
+      "id": 25,
+      "pass": true,
+      "violations": [],
+      "calls": [],
+      "ms": 38,
+      "cost_usd": 0,
+      "outcome": "clarify",
+      "reply": "Which dish would you like me to change?"
+    },
+    {
+      "id": 26,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 51,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No exact match in Mumbai. Would you like one of these alternatives?"
+    },
+    {
+      "id": 27,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "ms": 89,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "1 × Gulab Jamun (Large) from Sweet Co 111 · ₹126 · 35 min · Delhi city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 28,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "ms": 104,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "1 × Veg Dum Biryani (Combo) from Masala Point 100 · ₹286 · 23 min · Hyderabad city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 29,
+      "pass": false,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 56,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No exact match in Pune. Would you like one of these alternatives?"
+    },
+    {
+      "id": 30,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "ms": 103,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "1 × Medu Vada (Special) from Tiffin Junction 90 · ₹341 · 21 min · Chennai city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 31,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 64,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No exact match in Bengaluru. Would you like one of these alternatives?"
+    },
+    {
+      "id": 32,
+      "pass": true,
+      "violations": [],
+      "calls": [],
+      "ms": 39,
+      "cost_usd": 0,
+      "outcome": "clarify",
+      "reply": "Which dish would you like me to change?"
+    },
+    {
+      "id": 33,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 54,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No exact match in Delhi. Would you like one of these alternatives?"
+    },
+    {
+      "id": 34,
+      "pass": false,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 51,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No match with those limits. Would you like a different dish?"
+    },
+    {
+      "id": 35,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "ms": 88,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "1 × Idli Sambar (Regular) from Tadka Junction 29 · ₹286 · 22 min · Pune city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 36,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "ms": 164,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "2 × Hyderabadi Chicken Biryani (Large) from Grill Darbar 108 · ₹456 · 33 min · Chennai city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 37,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "ms": 88,
+      "cost_usd": 0,
+      "outcome": "preview",
+      "reply": "1 × Medu Vada from Sweet Corner 85 · ₹341 · 21 min · Bengaluru city centre. Place this order? Say yes or no."
+    },
+    {
+      "id": 38,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 51,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No exact match in Mumbai. Would you like one of these alternatives?"
+    },
+    {
+      "id": 39,
+      "pass": true,
+      "violations": [],
+      "calls": [],
+      "ms": 39,
+      "cost_usd": 0,
+      "outcome": "clarify",
+      "reply": "Which dish would you like me to change?"
+    },
+    {
+      "id": 40,
+      "pass": true,
+      "violations": [],
+      "calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "ms": 65,
+      "cost_usd": 0,
+      "outcome": "alternative",
+      "reply": "No exact match in Hyderabad. Would you like one of these alternatives?"
+    }
+  ]
+}
